@@ -2,6 +2,8 @@
 
 A modern, responsive React application that simulates an AI image generator with a polished UI. Users can input prompts, generate images using mock data, view generation history, and manage their creations.
 
+**Demo**: https://anastasiasokolova.github.io/ai-image-generator-v1/
+
 
 ## Technical Stack
 
